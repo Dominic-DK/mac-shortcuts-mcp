@@ -12,7 +12,7 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>5B2FDEF7-513D-4487-8D3B-CDD4E549A9DB</string>
+				<string>F1B4865D-70C2-40B8-BBF7-2B711A36D5D3</string>
 			</dict>
 		</dict>
 		<dict>
@@ -21,7 +21,7 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>F67E070A-CBCD-44ED-A63A-50C93D46284A</string>
+				<string>DA5AD7D8-B752-412B-BA80-5416235BB6D4</string>
 				<key>WFTextActionText</key>
 				<dict>
 					<key>Value</key>
@@ -42,7 +42,7 @@
 								<key>OutputName</key>
 								<string>현재 위치</string>
 								<key>OutputUUID</key>
-								<string>5B2FDEF7-513D-4487-8D3B-CDD4E549A9DB</string>
+								<string>F1B4865D-70C2-40B8-BBF7-2B711A36D5D3</string>
 								<key>Type</key>
 								<string>ActionOutput</string>
 							</dict>
@@ -60,7 +60,7 @@
 								<key>OutputName</key>
 								<string>현재 위치</string>
 								<key>OutputUUID</key>
-								<string>5B2FDEF7-513D-4487-8D3B-CDD4E549A9DB</string>
+								<string>F1B4865D-70C2-40B8-BBF7-2B711A36D5D3</string>
 								<key>Type</key>
 								<string>ActionOutput</string>
 							</dict>
@@ -78,7 +78,7 @@
 								<key>OutputName</key>
 								<string>현재 위치</string>
 								<key>OutputUUID</key>
-								<string>5B2FDEF7-513D-4487-8D3B-CDD4E549A9DB</string>
+								<string>F1B4865D-70C2-40B8-BBF7-2B711A36D5D3</string>
 								<key>Type</key>
 								<string>ActionOutput</string>
 							</dict>
@@ -96,7 +96,7 @@
 								<key>OutputName</key>
 								<string>현재 위치</string>
 								<key>OutputUUID</key>
-								<string>5B2FDEF7-513D-4487-8D3B-CDD4E549A9DB</string>
+								<string>F1B4865D-70C2-40B8-BBF7-2B711A36D5D3</string>
 								<key>Type</key>
 								<string>ActionOutput</string>
 							</dict>
@@ -115,7 +115,7 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>85C7F74C-DA29-41DC-ADC8-AC183CACD076</string>
+				<string>791963F5-5E66-4C20-875D-E903DAC7A305</string>
 				<key>WFOutput</key>
 				<dict>
 					<key>Value</key>
@@ -127,7 +127,7 @@
 								<key>OutputName</key>
 								<string>텍스트</string>
 								<key>OutputUUID</key>
-								<string>F67E070A-CBCD-44ED-A63A-50C93D46284A</string>
+								<string>DA5AD7D8-B752-412B-BA80-5416235BB6D4</string>
 								<key>Type</key>
 								<string>ActionOutput</string>
 							</dict>

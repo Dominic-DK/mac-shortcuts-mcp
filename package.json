@@ -1,8 +1,8 @@
 {
   "name": "mac-shortcuts-mcp",
   "mcpName": "io.github.Dominic-DK/mac-shortcuts-mcp",
-  "version": "0.1.2",
-  "description": "Let any AI agent read your Mac — Calendar, Reminders, Notes, Contacts, Clipboard, Location, Weather — through Apple Shortcuts. Read-only, local, no account.",
+  "version": "0.2.0",
+  "description": "Let any AI agent safely read your Mac — Mail, Outlook, Calendar, Reminders, Notes, Contacts, Safari, Screen OCR — read-only, local, no server.",
   "license": "MIT",
   "homepage": "https://github.com/Dominic-DK/mac-shortcuts-mcp",
   "repository": {

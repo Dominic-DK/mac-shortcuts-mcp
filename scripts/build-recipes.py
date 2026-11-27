@@ -16,7 +16,8 @@ OUT = pathlib.Path(__file__).resolve().parents[1] / "recipes"
 
 # 맥에서 반입·실행이 확인된 읽기 전용 레시피만. 쓰기(추가·발송)는 이 도구의 범위가 아니다.
 READ_ONLY = ["calendar.list", "reminders.list", "notes.find", "contacts.find",
-             "clipboard.get", "device.status", "location.get", "weather.now", "music.now"]
+             "clipboard.get", "device.status", "location.get", "weather.now", "music.now",
+             "photo.ocr", "screen.text"]
 
 spec = json.load(open(GEN / "recipes.json"))
 by_id = {r["id"]: r for r in spec["recipes"]}

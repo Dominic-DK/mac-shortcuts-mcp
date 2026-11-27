@@ -12,7 +12,7 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>607F4BBE-DA91-4510-9951-06D23BF1B826</string>
+				<string>BF0C9220-DE4A-4E7F-AD1F-F31F23B73407</string>
 			</dict>
 		</dict>
 		<dict>
@@ -21,7 +21,7 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>74FA3FFB-3B24-4CBF-98E5-11AF5470C0C4</string>
+				<string>BE01C3E1-FDBF-4F85-BA63-6B02DA3B8A7E</string>
 				<key>WFOutput</key>
 				<dict>
 					<key>Value</key>
@@ -33,7 +33,7 @@
 								<key>OutputName</key>
 								<string>클립보드</string>
 								<key>OutputUUID</key>
-								<string>607F4BBE-DA91-4510-9951-06D23BF1B826</string>
+								<string>BF0C9220-DE4A-4E7F-AD1F-F31F23B73407</string>
 								<key>Type</key>
 								<string>ActionOutput</string>
 							</dict>

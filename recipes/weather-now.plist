@@ -12,7 +12,7 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>3CA3267C-CCA8-48DB-8019-2E4C83BFB1FC</string>
+				<string>6387E8B6-DB59-4451-B088-7CFCD78D3024</string>
 			</dict>
 		</dict>
 		<dict>
@@ -21,7 +21,7 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>6E982E28-53A1-4F3E-B5ED-B00ED5F82A1F</string>
+				<string>37FAE6E2-D197-4224-8009-3875080D5EEF</string>
 				<key>WFTextActionText</key>
 				<dict>
 					<key>Value</key>
@@ -29,24 +29,6 @@
 						<key>attachmentsByRange</key>
 						<dict>
 							<key>{0, 1}</key>
-							<dict>
-								<key>Aggrandizements</key>
-								<array>
-									<dict>
-										<key>PropertyName</key>
-										<string>Name</string>
-										<key>Type</key>
-										<string>WFPropertyVariableAggrandizement</string>
-									</dict>
-								</array>
-								<key>OutputName</key>
-								<string>날씨 상태</string>
-								<key>OutputUUID</key>
-								<string>3CA3267C-CCA8-48DB-8019-2E4C83BFB1FC</string>
-								<key>Type</key>
-								<string>ActionOutput</string>
-							</dict>
-							<key>{4, 1}</key>
 							<dict>
 								<key>Aggrandizements</key>
 								<array>
@@ -60,11 +42,11 @@
 								<key>OutputName</key>
 								<string>날씨 상태</string>
 								<key>OutputUUID</key>
-								<string>3CA3267C-CCA8-48DB-8019-2E4C83BFB1FC</string>
+								<string>6387E8B6-DB59-4451-B088-7CFCD78D3024</string>
 								<key>Type</key>
 								<string>ActionOutput</string>
 							</dict>
-							<key>{8, 1}</key>
+							<key>{4, 1}</key>
 							<dict>
 								<key>Aggrandizements</key>
 								<array>
@@ -78,13 +60,13 @@
 								<key>OutputName</key>
 								<string>날씨 상태</string>
 								<key>OutputUUID</key>
-								<string>3CA3267C-CCA8-48DB-8019-2E4C83BFB1FC</string>
+								<string>6387E8B6-DB59-4451-B088-7CFCD78D3024</string>
 								<key>Type</key>
 								<string>ActionOutput</string>
 							</dict>
 						</dict>
 						<key>string</key>
-						<string>￼ · ￼ · ￼</string>
+						<string>￼ · ￼</string>
 					</dict>
 					<key>WFSerializationType</key>
 					<string>WFTextTokenString</string>
@@ -97,7 +79,7 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>D1AF728D-66ED-490A-A13B-7810672C626D</string>
+				<string>81CDBB24-4B4D-485A-8757-2E48FA0B0D17</string>
 				<key>WFOutput</key>
 				<dict>
 					<key>Value</key>
@@ -109,7 +91,7 @@
 								<key>OutputName</key>
 								<string>텍스트</string>
 								<key>OutputUUID</key>
-								<string>6E982E28-53A1-4F3E-B5ED-B00ED5F82A1F</string>
+								<string>37FAE6E2-D197-4224-8009-3875080D5EEF</string>
 								<key>Type</key>
 								<string>ActionOutput</string>
 							</dict>

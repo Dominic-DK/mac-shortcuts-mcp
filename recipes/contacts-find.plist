@@ -12,7 +12,7 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>BCBBA2F0-2183-4501-92C6-0D5F51623A56</string>
+				<string>2D7734C8-B9C9-41C6-A56E-6C72DEBFA248</string>
 				<key>WFContentItemFilter</key>
 				<dict>
 					<key>Value</key>
@@ -92,7 +92,7 @@
 						<key>OutputName</key>
 						<string>연락처</string>
 						<key>OutputUUID</key>
-						<string>BCBBA2F0-2183-4501-92C6-0D5F51623A56</string>
+						<string>2D7734C8-B9C9-41C6-A56E-6C72DEBFA248</string>
 						<key>Type</key>
 						<string>ActionOutput</string>
 					</dict>
@@ -100,7 +100,7 @@
 					<string>WFTextTokenAttachment</string>
 				</dict>
 				<key>UUID</key>
-				<string>ED0D7EA3-ED8B-4D39-A71D-1E0C8EC9E72D</string>
+				<string>2162286C-A425-4540-BB61-94DFB104C6B0</string>
 				<key>WFCountType</key>
 				<string>Items</string>
 			</dict>
@@ -111,9 +111,9 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>0272A9EF-5B7F-4970-96C5-91F95A589509</string>
+				<string>6A76F07F-D9A1-4FD8-83CF-DE087AE19417</string>
 				<key>UUID</key>
-				<string>5FE39968-6C10-4C0E-B6C9-6CC8B5C58430</string>
+				<string>ECB7F69E-1C2A-4B43-A0FA-A9D34366BE1F</string>
 				<key>WFControlFlowMode</key>
 				<integer>0</integer>
 				<key>WFInput</key>
@@ -123,7 +123,7 @@
 						<key>OutputName</key>
 						<string>연락처</string>
 						<key>OutputUUID</key>
-						<string>BCBBA2F0-2183-4501-92C6-0D5F51623A56</string>
+						<string>2D7734C8-B9C9-41C6-A56E-6C72DEBFA248</string>
 						<key>Type</key>
 						<string>ActionOutput</string>
 					</dict>
@@ -138,7 +138,7 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>6E7FE9AD-3DC9-4C8E-AB01-760E9782ADC9</string>
+				<string>09600DDA-7FCB-4D8D-BF3B-8F209ECA61B1</string>
 				<key>WFTextActionText</key>
 				<dict>
 					<key>Value</key>
@@ -224,9 +224,9 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>0272A9EF-5B7F-4970-96C5-91F95A589509</string>
+				<string>6A76F07F-D9A1-4FD8-83CF-DE087AE19417</string>
 				<key>UUID</key>
-				<string>EF773A94-5F60-4CD3-ABBE-B75EB691982C</string>
+				<string>10210D65-D84C-454F-9E41-9FC0C36CE72A</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -237,7 +237,7 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>5FA2B921-D047-409C-B0F8-C4C54F10E4AD</string>
+				<string>B1E68BFD-B883-4F59-AF89-D34D7710D72B</string>
 				<key>WFTextSeparator</key>
 				<string>New Lines</string>
 				<key>text</key>
@@ -247,7 +247,7 @@
 						<key>OutputName</key>
 						<string>반복 결과</string>
 						<key>OutputUUID</key>
-						<string>EF773A94-5F60-4CD3-ABBE-B75EB691982C</string>
+						<string>10210D65-D84C-454F-9E41-9FC0C36CE72A</string>
 						<key>Type</key>
 						<string>ActionOutput</string>
 					</dict>
@@ -262,7 +262,7 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>95970902-4316-4C22-ACAA-0D6E5490F92D</string>
+				<string>6344981B-BBAE-4505-85D0-F110AAA17954</string>
 				<key>WFTextActionText</key>
 				<dict>
 					<key>Value</key>
@@ -274,7 +274,7 @@
 								<key>OutputName</key>
 								<string>개수</string>
 								<key>OutputUUID</key>
-								<string>ED0D7EA3-ED8B-4D39-A71D-1E0C8EC9E72D</string>
+								<string>2162286C-A425-4540-BB61-94DFB104C6B0</string>
 								<key>Type</key>
 								<string>ActionOutput</string>
 							</dict>
@@ -283,7 +283,7 @@
 								<key>OutputName</key>
 								<string>결합된 텍스트</string>
 								<key>OutputUUID</key>
-								<string>5FA2B921-D047-409C-B0F8-C4C54F10E4AD</string>
+								<string>B1E68BFD-B883-4F59-AF89-D34D7710D72B</string>
 								<key>Type</key>
 								<string>ActionOutput</string>
 							</dict>
@@ -303,7 +303,7 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>5E1593A2-94B2-4681-AF5D-AEB43ACC06CF</string>
+				<string>069EA79F-383E-4329-AE33-F6209EE5EA02</string>
 				<key>WFOutput</key>
 				<dict>
 					<key>Value</key>
@@ -315,7 +315,7 @@
 								<key>OutputName</key>
 								<string>텍스트</string>
 								<key>OutputUUID</key>
-								<string>95970902-4316-4C22-ACAA-0D6E5490F92D</string>
+								<string>6344981B-BBAE-4505-85D0-F110AAA17954</string>
 								<key>Type</key>
 								<string>ActionOutput</string>
 							</dict>

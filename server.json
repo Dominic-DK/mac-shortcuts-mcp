@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Dominic-DK/mac-shortcuts-mcp",
   "title": "Mac Shortcuts — read your Mac from any agent",
-  "description": "Read your Mac's Calendar, Reminders, Notes, Contacts and more via Shortcuts. Read-only, local.",
-  "version": "0.1.2",
+  "description": "Read Mail, Outlook, Calendar, Notes, Contacts & Screen OCR locally on Mac. Read-only.",
+  "version": "0.2.0",
   "websiteUrl": "https://github.com/Dominic-DK/mac-shortcuts-mcp",
   "repository": {
     "url": "https://github.com/Dominic-DK/mac-shortcuts-mcp",
@@ -15,7 +15,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "mac-shortcuts-mcp",
-      "version": "0.1.2",
+      "version": "0.2.0",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"

@@ -12,7 +12,7 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>4430510B-A3BA-4AA6-895F-191DE64B8F63</string>
+				<string>A3522A27-F3CF-4DFF-8E5A-2CD35A8CA73E</string>
 			</dict>
 		</dict>
 		<dict>
@@ -21,7 +21,7 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>FC798903-5B1B-43A3-A1E5-5710BD5DFDE7</string>
+				<string>EFBE72DC-03FB-4EB0-9592-3695983FFFBD</string>
 				<key>WFTextActionText</key>
 				<dict>
 					<key>Value</key>
@@ -42,7 +42,7 @@
 								<key>OutputName</key>
 								<string>현재 노래</string>
 								<key>OutputUUID</key>
-								<string>4430510B-A3BA-4AA6-895F-191DE64B8F63</string>
+								<string>A3522A27-F3CF-4DFF-8E5A-2CD35A8CA73E</string>
 								<key>Type</key>
 								<string>ActionOutput</string>
 							</dict>
@@ -60,7 +60,7 @@
 								<key>OutputName</key>
 								<string>현재 노래</string>
 								<key>OutputUUID</key>
-								<string>4430510B-A3BA-4AA6-895F-191DE64B8F63</string>
+								<string>A3522A27-F3CF-4DFF-8E5A-2CD35A8CA73E</string>
 								<key>Type</key>
 								<string>ActionOutput</string>
 							</dict>
@@ -78,7 +78,7 @@
 								<key>OutputName</key>
 								<string>현재 노래</string>
 								<key>OutputUUID</key>
-								<string>4430510B-A3BA-4AA6-895F-191DE64B8F63</string>
+								<string>A3522A27-F3CF-4DFF-8E5A-2CD35A8CA73E</string>
 								<key>Type</key>
 								<string>ActionOutput</string>
 							</dict>
@@ -97,7 +97,7 @@
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>034184E8-1238-47A9-B435-13CB9208EA72</string>
+				<string>D2B0EEBE-FC52-4650-BA58-D859C2B7624A</string>
 				<key>WFOutput</key>
 				<dict>
 					<key>Value</key>
@@ -109,7 +109,7 @@
 								<key>OutputName</key>
 								<string>텍스트</string>
 								<key>OutputUUID</key>
-								<string>FC798903-5B1B-43A3-A1E5-5710BD5DFDE7</string>
+								<string>EFBE72DC-03FB-4EB0-9592-3695983FFFBD</string>
 								<key>Type</key>
 								<string>ActionOutput</string>
 							</dict>
